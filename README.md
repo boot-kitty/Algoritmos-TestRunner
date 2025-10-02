@@ -1,5 +1,9 @@
 # Algoritmos-TestRunner
 
+### DISCLAIMER: este no es un script oficial del ramo. Y no me responsabilizo por ningún tipo de daño o pérdida en la que se pueda incurrir mediante su uso.
+
+## 1. Setup
+
 ### 1.1 Directorio del script 
 Primero descarga el script con su archivo de configuración, y ubica ambos donde se encuentra el ```root``` de tu repositorio. En mi caso el directorio se ve de la siguiente forma:
 
