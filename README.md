@@ -30,3 +30,7 @@ Para correr los tests utiliza el siguiente comando
 ```bash
 ./run-tests.sh
 ```
+
+## 3. Extendiendo los tests
+
+Para agregar mas tests asegurate de tener un par de archivos `ìnput_xx` `output_xx.txt` con los inputs del programa y output esperado
